@@ -5,8 +5,10 @@
 @tailwind utilities;
 
 @font-face {
-  font-family: "Bitram";
-  src: url("/fonts/Bitram.ttf") format("truetype");
+  font-family: "Tektur";
+  src: url("/fonts/Tektur.ttf") format("truetype");
+  font-weight: 400 900;
+  font-stretch: 75% 100%;
   font-display: swap;
 }
 

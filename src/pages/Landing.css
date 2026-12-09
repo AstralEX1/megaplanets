@@ -98,7 +98,7 @@
   place-items: center;
   border: 1px solid var(--landing-mineral);
   color: var(--landing-mineral);
-  font-family: Bitram, Sora, sans-serif;
+  font-family: Tektur, Sora, sans-serif;
   font-size: 1.05rem;
   line-height: 1;
 }
@@ -177,7 +177,7 @@
 .landing h1 em,
 .landing h2 em {
   color: var(--landing-mineral);
-  font-family: Bitram, Sora, sans-serif;
+  font-family: Tektur, Sora, sans-serif;
   font-style: normal;
   font-weight: 400;
   letter-spacing: -0.045em;
@@ -238,14 +238,14 @@
 
 .landing-hero-title .landing-split-line-accent {
   color: var(--landing-mineral);
-  font-family: Bitram, Sora, sans-serif;
+  font-family: Tektur, Sora, sans-serif;
   font-weight: 400;
   letter-spacing: -0.045em;
 }
 
 .landing-mechanics-heading .landing-split-line-accent {
   color: var(--landing-mineral);
-  font-family: Bitram, Sora, sans-serif;
+  font-family: Tektur, Sora, sans-serif;
   font-weight: 400;
   letter-spacing: -0.045em;
 }
@@ -606,7 +606,7 @@
 
 .landing-ticket-visual strong {
   color: var(--landing-dust);
-  font-family: Bitram, Sora, sans-serif;
+  font-family: Tektur, Sora, sans-serif;
   font-size: clamp(3.1rem, 6vw, 5.7rem);
   font-weight: 400;
   letter-spacing: -0.06em;
